@@ -1,0 +1,219 @@
+*{
+    margin:0%;
+    padding: 0%;
+    box-sizing: border-box;
+      
+} 
+
+body{
+   border: 8px solid greenyellow;
+   background-image:url('Blue-Foods-CO662-FE.jpg');
+   background-position:center;
+   background-size:cover;
+   
+   
+   background-repeat: no-repeat;
+
+}
+.box{
+    display: flex;
+     align-items: center;
+     
+     
+    
+}
+.box1{
+
+    margin: 20px;
+    border-radius: 10px;
+    height: 90px;
+    width:400px;
+    border: 6px solid rgb(183, 11, 11);
+    background-color: black;
+    color: white;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+    font-style: italic;
+
+
+}
+.box2{
+    margin: 20px;
+    border-radius: 10px;
+    height: 60px;
+    width:500px;
+    border: 6px solid rgb(176, 11, 11);
+    background-color: black;
+    color: white;
+     display: flex; 
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+    font-style: italic;
+
+}
+.box3{
+    margin: 20px;
+    border-radius: 10px;
+    height: 90px;
+    width:400px;
+    border: 6px solid #c21111;
+    background-color: black;
+    color: white;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+    font-style: italic;
+
+
+}
+
+
+   .main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ 
+
+  }  
+   .ctrl{
+    display: block;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    line-height: 29px;
+    color: red;
+    font-weight: 600;
+    font-size: larger;
+
+
+     
+  }
+
+
+.form{
+    
+    height: 600px;
+    width:400px;
+    border: 6px dashed rgb(202, 16, 16);
+     margin-right: 410px; 
+    
+
+    }
+h1{
+    color: blue;
+    font-size: xx-large;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin:10px;
+  }  
+    
+
+    
+    
+
+.circle{
+    height: 400px;
+    width: 400px;
+    border: 8px solid yellow;
+    border-radius: 50%;
+    margin:10px;
+    background-color: aquamarine;
+    
+    align-content: center;
+    text-decoration-line: underline;
+    font-style: italic;
+    text-align: center;
+    line-height:2em;
+    font-size: x-large;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    color: white;
+    
+     
+
+}
+
+.menu{
+    height:80px;
+    width: 400px;
+    border: 6px solid red;
+    margin: 30px;
+    border-radius: 10px;
+    background-color: black;
+    align-content: center;
+    text-align:center ;
+    font-size: large;
+    font-style: italic;
+    font-weight: bold;
+    
+}
+
+.aa{
+    display: flex;
+    justify-content:space-around;
+    gap: 54px;
+    margin-top: 40px;
+    
+    
+}
+
+
+.f1 , .f2 , .f3 {
+height: 300px;
+width: 300px;
+border: 2px solid black;
+border-radius: 20px;
+
+background-color: aqua;
+line-height: 30px;
+font-size: large;
+text-align: center;
+
+}
+ul{
+    justify-content: center;
+    
+    padding-left: 120px;
+    padding-top: 20px;
+    
+    
+    
+}
+h2{
+    padding: 10px 5px;
+}
+li{
+    
+     text-align: left; 
+}
+
+.bb{
+    display: flex;
+    justify-content:space-around;
+    gap: 54px;
+}
+
+
+.f4 , .f5 , .f6 {
+height: 300px;
+width: 300px;
+border: 2px solid black;
+border-radius: 20px;
+margin: 40px;
+background-color: aqua;
+line-height:30px;
+font-size: large;
+text-align: center;
+
+
+}
+
+
